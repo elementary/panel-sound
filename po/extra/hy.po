@@ -8,90 +8,101 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-22 10:56+0000\n"
-"PO-Revision-Date: 2019-11-07 11:39-0800\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-28 21:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
+"indicator-sound-extra/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/sound.metainfo.xml.in:11
 msgid "Sound Indicator"
-msgstr ""
+msgstr "Ձայնի ինդիկատոր"
 
 #: data/sound.metainfo.xml.in:12
 msgid ""
 "Adjust speaker and microphone volume or see Now Playing information and "
 "media controls"
 msgstr ""
+"Կարգավորեք բարձրախոսի և խոսափողի ձայնի ուժգնությունը կամ տեսեք ընթացիկ "
+"նվագարկման տվյալներն ու կառավարման կոճակները"
 
 #: data/sound.metainfo.xml.in:28
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/sound.metainfo.xml.in:36 data/sound.metainfo.xml.in:48
 #: data/sound.metainfo.xml.in:61 data/sound.metainfo.xml.in:73
 #: data/sound.metainfo.xml.in:88 data/sound.metainfo.xml.in:103
 #: data/sound.metainfo.xml.in:116 data/sound.metainfo.xml.in:130
 msgid "Minor updates"
-msgstr ""
+msgstr "Փոքր թարմացումներ"
 
 #: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:51
 #: data/sound.metainfo.xml.in:63 data/sound.metainfo.xml.in:75
 #: data/sound.metainfo.xml.in:92 data/sound.metainfo.xml.in:109
 #: data/sound.metainfo.xml.in:119 data/sound.metainfo.xml.in:135
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/sound.metainfo.xml.in:50
 msgid "Use a toggle button for muting devices instead of a switch"
-msgstr ""
+msgstr "Սարքերը խլացնելու համար փոխարկիչի փոխարեն կիրառվել է փոխարկվող կոճակ"
 
 #: data/sound.metainfo.xml.in:90
 msgid "Use circle buttons for playback controls"
-msgstr ""
+msgstr "Նվագարկման կառավարման համար կիրառվել են կլոր կոճակներ"
 
 #: data/sound.metainfo.xml.in:91
 msgid "Middle-clicking the microphone indicator no longer mutes monitors"
 msgstr ""
+"Շտկվել է խոսափողի ինդիկատորը մկնիկի միջին կոճակով սեղմելիս մոնիտորային ձայնի "
+"խլացումը"
 
 #: data/sound.metainfo.xml.in:105
 msgid "Use device form factor when available to assign more accurate icons"
 msgstr ""
+"Ավելի ճշգրիտ պատկերակներ ընտրելու համար օգտագործվել է սարքի ձևաչափը, եթե այն "
+"հասանելի է"
 
 #: data/sound.metainfo.xml.in:106
 msgid "Provide a fallback device icon when none is available"
-msgstr ""
+msgstr "Ավելացվել է սարքի պահուստային պատկերակ, երբ այլ պատկերակ չկա"
 
 #: data/sound.metainfo.xml.in:107
 msgid "Fix missing switch animations"
-msgstr ""
+msgstr "Շտկվել է փոխարկիչների անիմացիայի բացակայությունը"
 
 #: data/sound.metainfo.xml.in:108
 msgid "Use the volume step value from GNOME Settings Daemon"
-msgstr ""
+msgstr "Օգտագործվել է GNOME Settings Daemon-ի ձայնի քայլի արժեքը"
 
 #: data/sound.metainfo.xml.in:118
 msgid "Show more specific icons for different types of devices"
-msgstr ""
+msgstr "Ավելացվել են տարբեր տեսակի սարքերի ավելի կոնկրետ պատկերակներ"
 
 #: data/sound.metainfo.xml.in:126
 msgid "New features"
-msgstr ""
+msgstr "Նոր հնարավորություններ"
 
 #: data/sound.metainfo.xml.in:128
 msgid "select specific input and output devices"
-msgstr ""
+msgstr "Ավելացվել է որոշակի մուտքային և ելքային սարքեր ընտրելու հնարավորություն"
 
 #: data/sound.metainfo.xml.in:132
 msgid "Hide temporary audio players when they stop"
 msgstr ""
+"Ապահովվել է ժամանակավոր աուդիո նվագարկիչների թաքցումը նվագարկումը "
+"դադարեցնելիս"
 
 #: data/sound.metainfo.xml.in:133
 msgid "Add a tooltip on hover"
-msgstr ""
+msgstr "Ավելացվել է կուրսորը պահելիս ցուցադրվող հուշում"
 
 #: data/sound.metainfo.xml.in:134
 msgid "Minor visual improvements"
-msgstr ""
+msgstr "Կատարվել են տեսողական փոքր բարելավումներ"
