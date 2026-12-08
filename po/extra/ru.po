@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-22 10:56+0000\n"
-"PO-Revision-Date: 2025-10-07 17:55+0000\n"
+"PO-Revision-Date: 2026-12-09 20:04+0000\n"
 "Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-sound-extra/ru/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/sound.metainfo.xml.in:11
 msgid "Sound Indicator"
@@ -80,7 +80,7 @@ msgstr "Исправлены отсутствующие анимации пер�
 
 #: data/sound.metainfo.xml.in:108
 msgid "Use the volume step value from GNOME Settings Daemon"
-msgstr "Использование шага громкости из GNOME Settings Daemon"
+msgstr "Использование шага громкости из демона настроек GNOME"
 
 #: data/sound.metainfo.xml.in:118
 msgid "Show more specific icons for different types of devices"
