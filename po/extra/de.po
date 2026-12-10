@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-22 10:56+0000\n"
+"POT-Creation-Date: 2026-12-10 19:25+0000\n"
 "PO-Revision-Date: 2021-07-21 03:37+0000\n"
 "Last-Translator: supaeasy <ismo+github@wolffson.ch>\n"
 "Language-Team: German <https://l10n.elementary.io/projects/wingpanel/"
@@ -35,41 +35,48 @@ msgstr ""
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/sound.metainfo.xml.in:36 data/sound.metainfo.xml.in:48
-#: data/sound.metainfo.xml.in:61 data/sound.metainfo.xml.in:73
-#: data/sound.metainfo.xml.in:88 data/sound.metainfo.xml.in:103
-#: data/sound.metainfo.xml.in:116 data/sound.metainfo.xml.in:130
-msgid "Minor updates"
+#: data/sound.metainfo.xml.in:36
+#, fuzzy
+#| msgid "Minor updates"
+msgid "Minor updates:"
 msgstr "Kleinere Aktualisierungen"
 
-#: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:51
-#: data/sound.metainfo.xml.in:63 data/sound.metainfo.xml.in:75
-#: data/sound.metainfo.xml.in:92 data/sound.metainfo.xml.in:109
-#: data/sound.metainfo.xml.in:119 data/sound.metainfo.xml.in:135
+#: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:52
+#: data/sound.metainfo.xml.in:65 data/sound.metainfo.xml.in:77
+#: data/sound.metainfo.xml.in:89 data/sound.metainfo.xml.in:106
+#: data/sound.metainfo.xml.in:123 data/sound.metainfo.xml.in:133
+#: data/sound.metainfo.xml.in:149
 msgid "Updated translations"
 msgstr "Aktualisierte Übersetzungen"
 
-#: data/sound.metainfo.xml.in:50
+#: data/sound.metainfo.xml.in:50 data/sound.metainfo.xml.in:62
+#: data/sound.metainfo.xml.in:75 data/sound.metainfo.xml.in:87
+#: data/sound.metainfo.xml.in:102 data/sound.metainfo.xml.in:117
+#: data/sound.metainfo.xml.in:130 data/sound.metainfo.xml.in:144
+msgid "Minor updates"
+msgstr "Kleinere Aktualisierungen"
+
+#: data/sound.metainfo.xml.in:64
 msgid "Use a toggle button for muting devices instead of a switch"
 msgstr ""
 
-#: data/sound.metainfo.xml.in:90
+#: data/sound.metainfo.xml.in:104
 msgid "Use circle buttons for playback controls"
 msgstr ""
 
-#: data/sound.metainfo.xml.in:91
+#: data/sound.metainfo.xml.in:105
 msgid "Middle-clicking the microphone indicator no longer mutes monitors"
 msgstr ""
 
-#: data/sound.metainfo.xml.in:105
+#: data/sound.metainfo.xml.in:119
 msgid "Use device form factor when available to assign more accurate icons"
 msgstr ""
 
-#: data/sound.metainfo.xml.in:106
+#: data/sound.metainfo.xml.in:120
 msgid "Provide a fallback device icon when none is available"
 msgstr ""
 
-#: data/sound.metainfo.xml.in:107
+#: data/sound.metainfo.xml.in:121
 #, fuzzy
 #| msgid "Fix opacity flash during icon animation"
 msgid "Fix missing switch animations"
@@ -77,31 +84,31 @@ msgstr ""
 "Behebt einen Fehler, bei dem die Transparenz während einer Icon-Animation "
 "aufblitzte"
 
-#: data/sound.metainfo.xml.in:108
+#: data/sound.metainfo.xml.in:122
 msgid "Use the volume step value from GNOME Settings Daemon"
 msgstr ""
 
-#: data/sound.metainfo.xml.in:118
+#: data/sound.metainfo.xml.in:132
 msgid "Show more specific icons for different types of devices"
 msgstr ""
 
-#: data/sound.metainfo.xml.in:126
+#: data/sound.metainfo.xml.in:140
 msgid "New features"
 msgstr "Neue Funktionen"
 
-#: data/sound.metainfo.xml.in:128
+#: data/sound.metainfo.xml.in:142
 msgid "select specific input and output devices"
 msgstr "bestimmte In- und Outputgeräte auswählen"
 
-#: data/sound.metainfo.xml.in:132
+#: data/sound.metainfo.xml.in:146
 msgid "Hide temporary audio players when they stop"
 msgstr "Verstecke temporäre Audioquellen wenn diese stoppen"
 
-#: data/sound.metainfo.xml.in:133
+#: data/sound.metainfo.xml.in:147
 msgid "Add a tooltip on hover"
 msgstr "Zeige Tooltip beim Darüberfahren"
 
-#: data/sound.metainfo.xml.in:134
+#: data/sound.metainfo.xml.in:148
 msgid "Minor visual improvements"
 msgstr "Kleinere optische Verbesserungen"
 

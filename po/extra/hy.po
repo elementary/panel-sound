@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-22 10:56+0000\n"
+"POT-Creation-Date: 2026-12-10 19:25+0000\n"
 "PO-Revision-Date: 2026-11-28 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
@@ -35,74 +35,82 @@ msgstr ""
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/sound.metainfo.xml.in:36 data/sound.metainfo.xml.in:48
-#: data/sound.metainfo.xml.in:61 data/sound.metainfo.xml.in:73
-#: data/sound.metainfo.xml.in:88 data/sound.metainfo.xml.in:103
-#: data/sound.metainfo.xml.in:116 data/sound.metainfo.xml.in:130
-msgid "Minor updates"
+#: data/sound.metainfo.xml.in:36
+#, fuzzy
+#| msgid "Minor updates"
+msgid "Minor updates:"
 msgstr "Փոքր թարմացումներ"
 
-#: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:51
-#: data/sound.metainfo.xml.in:63 data/sound.metainfo.xml.in:75
-#: data/sound.metainfo.xml.in:92 data/sound.metainfo.xml.in:109
-#: data/sound.metainfo.xml.in:119 data/sound.metainfo.xml.in:135
+#: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:52
+#: data/sound.metainfo.xml.in:65 data/sound.metainfo.xml.in:77
+#: data/sound.metainfo.xml.in:89 data/sound.metainfo.xml.in:106
+#: data/sound.metainfo.xml.in:123 data/sound.metainfo.xml.in:133
+#: data/sound.metainfo.xml.in:149
 msgid "Updated translations"
 msgstr "Թարմացված թարգմանություններ"
 
-#: data/sound.metainfo.xml.in:50
+#: data/sound.metainfo.xml.in:50 data/sound.metainfo.xml.in:62
+#: data/sound.metainfo.xml.in:75 data/sound.metainfo.xml.in:87
+#: data/sound.metainfo.xml.in:102 data/sound.metainfo.xml.in:117
+#: data/sound.metainfo.xml.in:130 data/sound.metainfo.xml.in:144
+msgid "Minor updates"
+msgstr "Փոքր թարմացումներ"
+
+#: data/sound.metainfo.xml.in:64
 msgid "Use a toggle button for muting devices instead of a switch"
 msgstr "Սարքերը խլացնելու համար փոխարկիչի փոխարեն կիրառվել է փոխարկվող կոճակ"
 
-#: data/sound.metainfo.xml.in:90
+#: data/sound.metainfo.xml.in:104
 msgid "Use circle buttons for playback controls"
 msgstr "Նվագարկման կառավարման համար կիրառվել են կլոր կոճակներ"
 
-#: data/sound.metainfo.xml.in:91
+#: data/sound.metainfo.xml.in:105
 msgid "Middle-clicking the microphone indicator no longer mutes monitors"
 msgstr ""
 "Շտկվել է խոսափողի ինդիկատորը մկնիկի միջին կոճակով սեղմելիս մոնիտորային ձայնի "
 "խլացումը"
 
-#: data/sound.metainfo.xml.in:105
+#: data/sound.metainfo.xml.in:119
 msgid "Use device form factor when available to assign more accurate icons"
 msgstr ""
 "Ավելի ճշգրիտ պատկերակներ ընտրելու համար օգտագործվել է սարքի ձևաչափը, եթե այն "
 "հասանելի է"
 
-#: data/sound.metainfo.xml.in:106
+#: data/sound.metainfo.xml.in:120
 msgid "Provide a fallback device icon when none is available"
 msgstr "Ավելացվել է սարքի պահուստային պատկերակ, երբ այլ պատկերակ չկա"
 
-#: data/sound.metainfo.xml.in:107
+#: data/sound.metainfo.xml.in:121
 msgid "Fix missing switch animations"
 msgstr "Շտկվել է փոխարկիչների անիմացիայի բացակայությունը"
 
-#: data/sound.metainfo.xml.in:108
+#: data/sound.metainfo.xml.in:122
 msgid "Use the volume step value from GNOME Settings Daemon"
 msgstr "Օգտագործվել է GNOME Settings Daemon-ի ձայնի քայլի արժեքը"
 
-#: data/sound.metainfo.xml.in:118
+#: data/sound.metainfo.xml.in:132
 msgid "Show more specific icons for different types of devices"
 msgstr "Ավելացվել են տարբեր տեսակի սարքերի ավելի կոնկրետ պատկերակներ"
 
-#: data/sound.metainfo.xml.in:126
+#: data/sound.metainfo.xml.in:140
 msgid "New features"
 msgstr "Նոր հնարավորություններ"
 
-#: data/sound.metainfo.xml.in:128
+#: data/sound.metainfo.xml.in:142
 msgid "select specific input and output devices"
-msgstr "Ավելացվել է որոշակի մուտքային և ելքային սարքեր ընտրելու հնարավորություն"
+msgstr ""
+"Ավելացվել է որոշակի մուտքային և ելքային սարքեր ընտրելու հնարավորություն"
 
-#: data/sound.metainfo.xml.in:132
+#: data/sound.metainfo.xml.in:146
 msgid "Hide temporary audio players when they stop"
 msgstr ""
 "Ապահովվել է ժամանակավոր աուդիո նվագարկիչների թաքցումը նվագարկումը "
 "դադարեցնելիս"
 
-#: data/sound.metainfo.xml.in:133
+#: data/sound.metainfo.xml.in:147
 msgid "Add a tooltip on hover"
 msgstr "Ավելացվել է կուրսորը պահելիս ցուցադրվող հուշում"
 
-#: data/sound.metainfo.xml.in:134
+#: data/sound.metainfo.xml.in:148
 msgid "Minor visual improvements"
 msgstr "Կատարվել են տեսողական փոքր բարելավումներ"
