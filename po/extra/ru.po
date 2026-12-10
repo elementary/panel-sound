@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-10 19:25+0000\n"
-"PO-Revision-Date: 2026-12-09 20:04+0000\n"
-"Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 20:05+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-"
+"autotranslate@weblate.org>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-sound-extra/ru/>\n"
 "Language: ru\n"
@@ -37,10 +38,8 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/sound.metainfo.xml.in:36
-#, fuzzy
-#| msgid "Minor updates"
 msgid "Minor updates:"
-msgstr "Незначительные обновления"
+msgstr "Незначительные обновления:"
 
 #: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:52
 #: data/sound.metainfo.xml.in:65 data/sound.metainfo.xml.in:77
