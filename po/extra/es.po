@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-10 19:25+0000\n"
-"PO-Revision-Date: 2025-10-08 21:55+0000\n"
-"Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
+"PO-Revision-Date: 2026-12-11 20:05+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-"
+"autotranslate@weblate.org>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-sound-extra/es/>\n"
 "Language: es\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/sound.metainfo.xml.in:11
 msgid "Sound Indicator"
@@ -36,10 +37,8 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/sound.metainfo.xml.in:36
-#, fuzzy
-#| msgid "Minor updates"
 msgid "Minor updates:"
-msgstr "Actualizaciones menores"
+msgstr "Actualizaciones menores:"
 
 #: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:52
 #: data/sound.metainfo.xml.in:65 data/sound.metainfo.xml.in:77
