@@ -31,6 +31,20 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-09" urgency="medium">
+      <description>
+        <p>Minor updates:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/panel-sound/issues/223">Selecting from multiple available audio devices behavior</issue>
+        <issue url="https://github.com/elementary/panel-sound/issues/324">Regression: libsound.so still crashes Wingpanel on audio activity (eOS 8.1, Wayland and X11)</issue>
+        <issue url="https://github.com/elementary/panel-sound/issues/322">Gresource volume icons</issue>
+      </issues>
+    </release>
+
     <release version="8.0.3" date="2026-02-05" urgency="medium">
       <description>
         <p>Minor updates</p>
