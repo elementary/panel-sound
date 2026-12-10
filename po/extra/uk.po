@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-10 19:25+0000\n"
-"PO-Revision-Date: 2025-12-05 19:55+0000\n"
-"Last-Translator: Ihor Hordiichuk <igor_ck@outlook.com>\n"
+"PO-Revision-Date: 2026-12-11 20:05+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-"
+"autotranslate@weblate.org>\n"
 "Language-Team: Ukrainian <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-sound-extra/uk/>\n"
 "Language: uk\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/sound.metainfo.xml.in:11
 msgid "Sound Indicator"
@@ -37,10 +38,8 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/sound.metainfo.xml.in:36
-#, fuzzy
-#| msgid "Minor updates"
 msgid "Minor updates:"
-msgstr "Незначні оновлення"
+msgstr "Незначні оновлення:"
 
 #: data/sound.metainfo.xml.in:38 data/sound.metainfo.xml.in:52
 #: data/sound.metainfo.xml.in:65 data/sound.metainfo.xml.in:77
