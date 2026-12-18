@@ -31,7 +31,16 @@ public class SoundIndicator.Symbol : Granite.Bin {
                 return;
             }
 
-            svg.state = value;
+            if (timeout_id != 0) {
+                Source.remove (timeout_id);
+            }
+
+            //FIXME: workaround for Gtk 4.22 issue
+            timeout_id = Timeout.add_once (200, () => {
+                svg.state = value;
+                timeout_id = 0;
+            });
+
             notify_property ("state");
         }
     }
@@ -56,6 +65,7 @@ public class SoundIndicator.Symbol : Granite.Bin {
         }
     }
 
+    private uint timeout_id = 0;
     private Gtk.Image image;
     private Gtk.Svg svg;
 
