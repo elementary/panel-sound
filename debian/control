@@ -2,7 +2,7 @@ Source: io.elementary.panel.sound
 Section: x11
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                gettext,
                gobject-introspection,
                libaccountsservice-dev,
