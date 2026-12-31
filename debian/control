@@ -23,4 +23,5 @@ Architecture: any
 Depends: gnome-settings-daemon, ${misc:Depends}, ${shlibs:Depends}
 Enhances: io.elementary.wingpanel
 Description: WingPanel Sound Indicator
- WingPanel Sound Indicator
+ Adjust speaker and microphone volume
+ or see Now Playing information and media controls
